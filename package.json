@@ -1,0 +1,1 @@
+{"name":"aayan-todo-api","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22.13.0"},"scripts":{"start":"node --env-file-if-exists=.env server.js","start:offline":"node --env-file-if-exists=.env offline-server.js","test":"node --test tests/api.test.js","test:express":"node --test tests/express.test.js"},"dependencies":{"express":"^5.1.0"}}
